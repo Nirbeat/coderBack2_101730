@@ -1,5 +1,6 @@
 import userModel from "../models/user.model.js";
 import { createHash, isValidPassword } from "../utils.js";
+import jwt from "jsonwebtoken";
 
 export async function register(req, res, next) {
 
@@ -22,12 +23,21 @@ export async function register(req, res, next) {
 export async function login(req, res, next) {
     try {
         const { user } = req;
-        if (isValidPassword(password, user.password)) {
+
+        const{ password } = req.body;
+
+        if ( await isValidPassword(password, user.password)) {
             const sessionData = {
                 email: user.email,
                 role: user.role
             }
-            res.status(200).json(sessionData);
+
+            //TODO: secret -> guardar en variables de entorno 
+            //TODO: expiresIn -> guardar en variables de entorno 
+
+            const token = jwt.sign(sessionData,'123456',{expiresIn:'1h'});
+
+            res.status(200).json(token);
         } else {
             res.status(401).json({ message: "credenciales inválidas" });
 
@@ -35,4 +45,19 @@ export async function login(req, res, next) {
     } catch (error) {
         res.status(401).json({ error: error.message });
     }
+}
+
+export async function current(req,res,next){
+
+    
+
+    try{
+
+        
+        res.status(200).json({data:req.userJWT} );
+
+    }catch( error ){
+        res.status(500).json({error:error});
+    }
+
 }
