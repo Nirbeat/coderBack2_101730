@@ -1,0 +1,10 @@
+COOKIES
+    cookie parser
+    -res.cookie => setea cookie para envío
+    -configuracion de cookie
+    -eliminacion de cookie
+
+PASSPORT
+    -estrategias locales
+    -estrategia jwt
+    -estrategia OAuth
