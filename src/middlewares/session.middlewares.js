@@ -1,6 +1,7 @@
 import userModel from "../models/user.model.js";
 import jwt from "jsonwebtoken";
 import { verifyToken } from "../utils.js";
+import e from "express";
 
 
 export async function userExists(req, res, next) {
@@ -21,6 +22,7 @@ export async function validToken(req, res, next) {
         const { jwt } = req.signedCookies;
         // aca vamos a reemplazar por lectura de la cookie
         const token = verifyToken(jwt);
+
         req.user = token;
         next();
     } catch (error) {
@@ -28,3 +30,25 @@ export async function validToken(req, res, next) {
     }
 
 }
+
+
+export function autorizedRoles( roles = [] ){
+
+    return async function ( req, res, next ){
+
+        console.log(roles);
+        try{
+
+            if( ! roles.includes( req.user.role ) ){
+                return res.status(403).json({error:"No Autorizado"});
+            }
+            
+            next();
+            
+        }
+        catch( error ){
+            return res.status(500).json({error:error});
+        }
+    }
+}
+

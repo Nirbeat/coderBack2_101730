@@ -1,4 +1,4 @@
-import { Schema, model } from "mongoose";
+import { Schema, model, Types } from "mongoose";
 
 const eventSchema = new Schema({
     name: {
@@ -28,6 +28,10 @@ const eventSchema = new Schema({
     status: {
         type: Boolean,
         default: true
+    },
+    organizer:{
+        type: Types.ObjectId,
+        ref:"user"
     }
 });
 const eventModel = model("Event", eventSchema);
