@@ -22,12 +22,10 @@ async function registerCallback(req, username, password, done) {
         const { first_name, last_name } = req.body;
         const hashedPassword = await createHash(password);
         const user = await userModel.create({ email: username, password: hashedPassword, first_name, last_name });
-        // res.status(201).json({ newUser });
         done(null, user);
     } catch (error) {
         if (error.code == 11000) {
             done(error, false);
-            // res.status(409).json({ error: "el usuario ya existe" });
         }
         else {
             done(error.message, false);
@@ -48,19 +46,13 @@ async function loginCallback(username, password, done) {
                 last_name: user.last_name
             }
 
-            //TODO: secret -> guardar en variables de entorno 
-            //TODO: expiresIn -> guardar en variables de entorno 
-
             const token = signToken(sessionData);
             done(null, token);
-            // res.cookie("jwt", token, { signed: true, httpOnly: true, maxAge: 60000 }).status(200).json(token);
         } else {
-            // res.status(401).json({ message: "credenciales inválidas" });
             done(null, false);
         }
 
     } catch (error) {
-        // res.status(401).json({ error: error.message });
         done(error, false);
     }
 }

@@ -15,9 +15,13 @@ export async function isValidPassword(password, hashedPassword) {
 }
 
 export function signToken(data) {
-    return jwt.sign(data, env.JWT_SECRET, { expiresIn: 60000 });
+    return jwt.sign(data, env.JWT_SECRET, { expiresIn: 3 * 60000 });
 }
 
 export function verifyToken(token) {
     return jwt.verify(token, env.JWT_SECRET);
+}
+
+export function validateDate(date) {
+    if (date < new Date()) throw new Error("la fecha ya pasó");
 }

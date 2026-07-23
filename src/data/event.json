@@ -1,0 +1,1002 @@
+[
+  {
+    "name": "Rock Fest #1",
+    "date": "2026-08-15T19:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 85,
+    "capacity": 500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a01",
+    "category": "Concert"
+  },
+  {
+    "name": "Tech Summit #2",
+    "date": "2026-09-10T09:00:00.000Z",
+    "place": "Convention Center",
+    "price": 120,
+    "capacity": 1000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a02",
+    "category": "Conference"
+  },
+  {
+    "name": "Hamlet Play #3",
+    "date": "2026-08-20T20:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 45,
+    "capacity": 250,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a03",
+    "category": "Theater"
+  },
+  {
+    "name": "Modern Art Gallery #4",
+    "date": "2026-07-28T10:00:00.000Z",
+    "place": "National Museum",
+    "price": 15,
+    "capacity": 150,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a04",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Food & Wine Festival #5",
+    "date": "2026-10-05T12:00:00.000Z",
+    "place": "City Park",
+    "price": 30,
+    "capacity": 2000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a05",
+    "category": "Festival"
+  },
+  {
+    "name": "Coding BootCamp #6",
+    "date": "2026-08-01T09:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 0,
+    "capacity": 50,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a06",
+    "category": "Workshop"
+  },
+  {
+    "name": "Marathon 2026 #7",
+    "date": "2026-11-12T07:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 25,
+    "capacity": 5000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a07",
+    "category": "Sports"
+  },
+  {
+    "name": "Jazz Night #8",
+    "date": "2026-08-22T21:30:00.000Z",
+    "place": "Grand Arena",
+    "price": 60,
+    "capacity": 300,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a08",
+    "category": "Concert"
+  },
+  {
+    "name": "AI Revolution #9",
+    "date": "2026-09-25T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 150,
+    "capacity": 800,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a09",
+    "category": "Conference"
+  },
+  {
+    "name": "The Phantom of the Opera #10",
+    "date": "2026-09-02T19:30:00.000Z",
+    "place": "Broadway Theater",
+    "price": 75,
+    "capacity": 400,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a10",
+    "category": "Theater"
+  },
+  {
+    "name": "Science Expo #11",
+    "date": "2026-08-10T10:00:00.000Z",
+    "place": "National Museum",
+    "price": 20,
+    "capacity": 500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a11",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Summer Fest #12",
+    "date": "2026-07-25T16:00:00.000Z",
+    "place": "City Park",
+    "price": 40,
+    "capacity": 3000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a12",
+    "category": "Festival"
+  },
+  {
+    "name": "Cooking Masterclass #13",
+    "date": "2026-08-18T18:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 95,
+    "capacity": 30,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a13",
+    "category": "Workshop"
+  },
+  {
+    "name": "Basketball Championship #14",
+    "date": "2026-12-05T15:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 50,
+    "capacity": 4500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a14",
+    "category": "Sports"
+  },
+  {
+    "name": "Symphony Orchestra #15",
+    "date": "2026-10-14T20:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 110,
+    "capacity": 600,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a15",
+    "category": "Concert"
+  },
+  {
+    "name": "Marketing Masterclass #16",
+    "date": "2026-11-03T09:30:00.000Z",
+    "place": "Convention Center",
+    "price": 80,
+    "capacity": 200,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a16",
+    "category": "Conference"
+  },
+  {
+    "name": "Comedy Club Night #17",
+    "date": "2026-07-30T21:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 25,
+    "capacity": 150,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a17",
+    "category": "Theater"
+  },
+  {
+    "name": "Historical Museum Tour #18",
+    "date": "2026-08-05T11:00:00.000Z",
+    "place": "National Museum",
+    "price": 10,
+    "capacity": 80,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a18",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Film Festival #19",
+    "date": "2026-09-18T14:00:00.000Z",
+    "place": "City Park",
+    "price": 15,
+    "capacity": 1000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a19",
+    "category": "Festival"
+  },
+  {
+    "name": "Photography Basics #20",
+    "date": "2026-08-25T10:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 40,
+    "capacity": 25,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a20",
+    "category": "Workshop"
+  },
+  {
+    "name": "Charity Soccer Match #21",
+    "date": "2026-09-27T16:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 20,
+    "capacity": 3500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a21",
+    "category": "Sports"
+  },
+  {
+    "name": "Pop Concert #22",
+    "date": "2026-09-12T20:30:00.000Z",
+    "place": "Grand Arena",
+    "price": 95,
+    "capacity": 800,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a22",
+    "category": "Concert"
+  },
+  {
+    "name": "Startup Pitch Day #23",
+    "date": "2026-10-10T14:00:00.000Z",
+    "place": "Convention Center",
+    "price": 0,
+    "capacity": 150,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a23",
+    "category": "Conference"
+  },
+  {
+    "name": "Modern Dance Showcase #24",
+    "date": "2026-08-14T19:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 35,
+    "capacity": 180,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a24",
+    "category": "Theater"
+  },
+  {
+    "name": "Auto Show #25",
+    "date": "2026-11-20T10:00:00.000Z",
+    "place": "National Museum",
+    "price": 30,
+    "capacity": 2000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a25",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Cultural Fair #26",
+    "date": "2026-10-18T10:00:00.000Z",
+    "place": "City Park",
+    "price": 5,
+    "capacity": 5000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a26",
+    "category": "Festival"
+  },
+  {
+    "name": "UX/UI Design Intro #27",
+    "date": "2026-09-05T09:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 60,
+    "capacity": 40,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a27",
+    "category": "Workshop"
+  },
+  {
+    "name": "Tennis Tournament #28",
+    "date": "2026-08-30T09:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 45,
+    "capacity": 1500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a28",
+    "category": "Sports"
+  },
+  {
+    "name": "Indie Music Fest #29",
+    "date": "2026-09-08T17:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 55,
+    "capacity": 400,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a29",
+    "category": "Concert"
+  },
+  {
+    "name": "Design Week #30",
+    "date": "2026-10-22T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 100,
+    "capacity": 300,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a30",
+    "category": "Conference"
+  },
+  {
+    "name": "Musical Live #31",
+    "date": "2026-09-15T20:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 65,
+    "capacity": 350,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a31",
+    "category": "Theater"
+  },
+  {
+    "name": "Photo Exhibition #32",
+    "date": "2026-08-28T09:00:00.000Z",
+    "place": "National Museum",
+    "price": 12,
+    "capacity": 120,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a32",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Beer Expo #33",
+    "date": "2026-10-30T16:00:00.000Z",
+    "place": "City Park",
+    "price": 35,
+    "capacity": 1500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a33",
+    "category": "Festival"
+  },
+  {
+    "name": "Financial Planning #34",
+    "date": "2026-09-19T10:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 50,
+    "capacity": 60,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a34",
+    "category": "Workshop"
+  },
+  {
+    "name": "Yoga in the Park #35",
+    "date": "2026-08-02T08:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 10,
+    "capacity": 100,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a35",
+    "category": "Sports"
+  },
+  {
+    "name": "Rock Fest #36",
+    "date": "2026-08-29T20:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 80,
+    "capacity": 450,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a36",
+    "category": "Concert"
+  },
+  {
+    "name": "Tech Summit #37",
+    "date": "2026-11-05T09:00:00.000Z",
+    "place": "Convention Center",
+    "price": 130,
+    "capacity": 900,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a37",
+    "category": "Conference"
+  },
+  {
+    "name": "Hamlet Play #38",
+    "date": "2026-10-02T19:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 40,
+    "capacity": 200,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a38",
+    "category": "Theater"
+  },
+  {
+    "name": "Modern Art Gallery #39",
+    "date": "2026-09-12T10:00:00.000Z",
+    "place": "National Museum",
+    "price": 18,
+    "capacity": 200,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a39",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Food & Wine Festival #40",
+    "date": "2026-10-12T12:00:00.000Z",
+    "place": "City Park",
+    "price": 28,
+    "capacity": 2500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a40",
+    "category": "Festival"
+  },
+  {
+    "name": "Coding BootCamp #41",
+    "date": "2026-09-15T09:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 0,
+    "capacity": 45,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a41",
+    "category": "Workshop"
+  },
+  {
+    "name": "Marathon 2026 #42",
+    "date": "2026-10-25T07:30:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 30,
+    "capacity": 4000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a42",
+    "category": "Sports"
+  },
+  {
+    "name": "Jazz Night #43",
+    "date": "2026-09-04T21:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 50,
+    "capacity": 280,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a43",
+    "category": "Concert"
+  },
+  {
+    "name": "AI Revolution #44",
+    "date": "2026-10-15T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 140,
+    "capacity": 750,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a44",
+    "category": "Conference"
+  },
+  {
+    "name": "The Phantom of the Opera #45",
+    "date": "2026-09-22T20:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 80,
+    "capacity": 380,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a45",
+    "category": "Theater"
+  },
+  {
+    "name": "Science Expo #46",
+    "date": "2026-09-30T10:00:00.000Z",
+    "place": "National Museum",
+    "price": 22,
+    "capacity": 450,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a46",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Summer Fest #47",
+    "date": "2026-08-20T17:00:00.000Z",
+    "place": "City Park",
+    "price": 35,
+    "capacity": 2800,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a47",
+    "category": "Festival"
+  },
+  {
+    "name": "Cooking Masterclass #48",
+    "date": "2026-09-20T17:30:00.000Z",
+    "place": "Tech Hub",
+    "price": 85,
+    "capacity": 25,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a48",
+    "category": "Workshop"
+  },
+  {
+    "name": "Basketball Championship #49",
+    "date": "2026-11-30T16:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 55,
+    "capacity": 5000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a49",
+    "category": "Sports"
+  },
+  {
+    "name": "Symphony Orchestra #50",
+    "date": "2026-11-15T19:30:00.000Z",
+    "place": "Grand Arena",
+    "price": 120,
+    "capacity": 550,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a50",
+    "category": "Concert"
+  },
+  {
+    "name": "Marketing Masterclass #51",
+    "date": "2026-12-02T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 75,
+    "capacity": 180,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a51",
+    "category": "Conference"
+  },
+  {
+    "name": "Comedy Club Night #52",
+    "date": "2026-08-27T22:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 20,
+    "capacity": 140,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a52",
+    "category": "Theater"
+  },
+  {
+    "name": "Historical Museum Tour #53",
+    "date": "2026-09-08T11:30:00.000Z",
+    "place": "National Museum",
+    "price": 12,
+    "capacity": 90,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a53",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Film Festival #54",
+    "date": "2026-10-10T13:00:00.000Z",
+    "place": "City Park",
+    "price": 20,
+    "capacity": 1200,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a54",
+    "category": "Festival"
+  },
+  {
+    "name": "Photography Basics #55",
+    "date": "2026-09-18T10:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 45,
+    "capacity": 30,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a55",
+    "category": "Workshop"
+  },
+  {
+    "name": "Charity Soccer Match #56",
+    "date": "2026-10-14T15:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 15,
+    "capacity": 4000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a56",
+    "category": "Sports"
+  },
+  {
+    "name": "Pop Concert #57",
+    "date": "2026-10-05T20:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 85,
+    "capacity": 750,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a57",
+    "category": "Concert"
+  },
+  {
+    "name": "Startup Pitch Day #58",
+    "date": "2026-11-12T13:30:00.000Z",
+    "place": "Convention Center",
+    "price": 0,
+    "capacity": 120,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a58",
+    "category": "Conference"
+  },
+  {
+    "name": "Modern Dance Showcase #59",
+    "date": "2026-09-10T19:30:00.000Z",
+    "place": "Broadway Theater",
+    "price": 30,
+    "capacity": 160,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a59",
+    "category": "Theater"
+  },
+  {
+    "name": "Auto Show #60",
+    "date": "2026-12-15T09:00:00.000Z",
+    "place": "National Museum",
+    "price": 25,
+    "capacity": 1800,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a60",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Cultural Fair #61",
+    "date": "2026-11-08T10:00:00.000Z",
+    "place": "City Park",
+    "price": 8,
+    "capacity": 4500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a61",
+    "category": "Festival"
+  },
+  {
+    "name": "UX/UI Design Intro #62",
+    "date": "2026-10-01T09:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 65,
+    "capacity": 35,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a62",
+    "category": "Workshop"
+  },
+  {
+    "name": "Tennis Tournament #63",
+    "date": "2026-09-24T09:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 40,
+    "capacity": 1200,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a63",
+    "category": "Sports"
+  },
+  {
+    "name": "Indie Music Fest #64",
+    "date": "2026-10-12T17:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 50,
+    "capacity": 350,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a64",
+    "category": "Concert"
+  },
+  {
+    "name": "Design Week #65",
+    "date": "2026-11-18T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 95,
+    "capacity": 280,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a65",
+    "category": "Conference"
+  },
+  {
+    "name": "Musical Live #66",
+    "date": "2026-10-20T20:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 60,
+    "capacity": 300,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a66",
+    "category": "Theater"
+  },
+  {
+    "name": "Photo Exhibition #67",
+    "date": "2026-09-28T09:00:00.000Z",
+    "place": "National Museum",
+    "price": 10,
+    "capacity": 110,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a67",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Beer Expo #68",
+    "date": "2026-11-28T16:00:00.000Z",
+    "place": "City Park",
+    "price": 30,
+    "capacity": 1200,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a68",
+    "category": "Festival"
+  },
+  {
+    "name": "Financial Planning #69",
+    "date": "2026-10-15T10:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 45,
+    "capacity": 50,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a69",
+    "category": "Workshop"
+  },
+  {
+    "name": "Yoga in the Park #70",
+    "date": "2026-09-02T08:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 8,
+    "capacity": 90,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a70",
+    "category": "Sports"
+  },
+  {
+    "name": "Rock Fest #71",
+    "date": "2026-09-29T20:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 75,
+    "capacity": 400,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a71",
+    "category": "Concert"
+  },
+  {
+    "name": "Tech Summit #72",
+    "date": "2026-12-05T09:00:00.000Z",
+    "place": "Convention Center",
+    "price": 125,
+    "capacity": 850,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a72",
+    "category": "Conference"
+  },
+  {
+    "name": "Hamlet Play #73",
+    "date": "2026-11-02T19:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 38,
+    "capacity": 190,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a73",
+    "category": "Theater"
+  },
+  {
+    "name": "Modern Art Gallery #74",
+    "date": "2026-10-12T10:00:00.000Z",
+    "place": "National Museum",
+    "price": 15,
+    "capacity": 180,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a74",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Food & Wine Festival #75",
+    "date": "2026-11-12T12:00:00.000Z",
+    "place": "City Park",
+    "price": 25,
+    "capacity": 2200,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a75",
+    "category": "Festival"
+  },
+  {
+    "name": "Coding BootCamp #76",
+    "date": "2026-10-15T09:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 0,
+    "capacity": 40,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a76",
+    "category": "Workshop"
+  },
+  {
+    "name": "Marathon 2026 #77",
+    "date": "2026-11-25T07:30:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 28,
+    "capacity": 3800,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a77",
+    "category": "Sports"
+  },
+  {
+    "name": "Jazz Night #78",
+    "date": "2026-10-04T21:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 45,
+    "capacity": 250,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a78",
+    "category": "Concert"
+  },
+  {
+    "name": "AI Revolution #79",
+    "date": "2026-11-15T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 135,
+    "capacity": 700,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a79",
+    "category": "Conference"
+  },
+  {
+    "name": "The Phantom of the Opera #80",
+    "date": "2026-10-22T20:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 75,
+    "capacity": 350,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a80",
+    "category": "Theater"
+  },
+  {
+    "name": "Science Expo #81",
+    "date": "2026-10-30T10:00:00.000Z",
+    "place": "National Museum",
+    "price": 20,
+    "capacity": 400,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a81",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Summer Fest #82",
+    "date": "2026-09-20T17:00:00.000Z",
+    "place": "City Park",
+    "price": 30,
+    "capacity": 2500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a82",
+    "category": "Festival"
+  },
+  {
+    "name": "Cooking Masterclass #83",
+    "date": "2026-10-20T17:30:00.000Z",
+    "place": "Tech Hub",
+    "price": 80,
+    "capacity": 20,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a83",
+    "category": "Workshop"
+  },
+  {
+    "name": "Basketball Championship #84",
+    "date": "2026-12-15T16:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 50,
+    "capacity": 4800,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a84",
+    "category": "Sports"
+  },
+  {
+    "name": "Symphony Orchestra #85",
+    "date": "2026-12-05T19:30:00.000Z",
+    "place": "Grand Arena",
+    "price": 115,
+    "capacity": 500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a85",
+    "category": "Concert"
+  },
+  {
+    "name": "Marketing Masterclass #86",
+    "date": "2026-12-18T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 70,
+    "capacity": 150,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a86",
+    "category": "Conference"
+  },
+  {
+    "name": "Comedy Club Night #87",
+    "date": "2026-09-27T22:00:00.000Z",
+    "place": "Broadway Theater",
+    "price": 18,
+    "capacity": 120,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a87",
+    "category": "Theater"
+  },
+  {
+    "name": "Historical Museum Tour #88",
+    "date": "2026-10-08T11:30:00.000Z",
+    "place": "National Museum",
+    "price": 10,
+    "capacity": 80,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a88",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Film Festival #89",
+    "date": "2026-11-10T13:00:00.000Z",
+    "place": "City Park",
+    "price": 18,
+    "capacity": 1000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a89",
+    "category": "Festival"
+  },
+  {
+    "name": "Photography Basics #90",
+    "date": "2026-10-18T10:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 40,
+    "capacity": 25,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a90",
+    "category": "Workshop"
+  },
+  {
+    "name": "Charity Soccer Match #91",
+    "date": "2026-11-14T15:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 12,
+    "capacity": 3800,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a91",
+    "category": "Sports"
+  },
+  {
+    "name": "Pop Concert #92",
+    "date": "2026-11-05T20:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 80,
+    "capacity": 700,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a92",
+    "category": "Concert"
+  },
+  {
+    "name": "Startup Pitch Day #93",
+    "date": "2026-12-12T13:30:00.000Z",
+    "place": "Convention Center",
+    "price": 0,
+    "capacity": 100,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a93",
+    "category": "Conference"
+  },
+  {
+    "name": "Modern Dance Showcase #94",
+    "date": "2026-10-10T19:30:00.000Z",
+    "place": "Broadway Theater",
+    "price": 28,
+    "capacity": 150,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a94",
+    "category": "Theater"
+  },
+  {
+    "name": "Auto Show #95",
+    "date": "2027-01-15T09:00:00.000Z",
+    "place": "National Museum",
+    "price": 20,
+    "capacity": 1500,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a95",
+    "category": "Exhibition"
+  },
+  {
+    "name": "Cultural Fair #96",
+    "date": "2026-12-08T10:00:00.000Z",
+    "place": "City Park",
+    "price": 5,
+    "capacity": 4000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a96",
+    "category": "Festival"
+  },
+  {
+    "name": "UX/UI Design Intro #97",
+    "date": "2026-11-01T09:00:00.000Z",
+    "place": "Tech Hub",
+    "price": 60,
+    "capacity": 30,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a97",
+    "category": "Workshop"
+  },
+  {
+    "name": "Tennis Tournament #98",
+    "date": "2026-10-24T09:00:00.000Z",
+    "place": "Downtown Stadium",
+    "price": 35,
+    "capacity": 1000,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a98",
+    "category": "Sports"
+  },
+  {
+    "name": "Indie Music Fest #99",
+    "date": "2026-11-12T17:00:00.000Z",
+    "place": "Grand Arena",
+    "price": 45,
+    "capacity": 300,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789a99",
+    "category": "Concert"
+  },
+  {
+    "name": "Design Week #100",
+    "date": "2026-12-18T10:00:00.000Z",
+    "place": "Convention Center",
+    "price": 90,
+    "capacity": 250,
+    "status": true,
+    "organizer": "64b0f1a9b2b5123456789100",
+    "category": "Conference"
+  }
+]

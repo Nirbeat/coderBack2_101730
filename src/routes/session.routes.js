@@ -12,8 +12,6 @@ router.post("/register",
 
 router.post("/login",
     passport.authenticate("login", { session: false, passReqToCallback: true }),
-    // userExists, 
-    // login
     async (req, res, next) => {
         res.cookie("jwt", req.user, { signed: true, maxAge: 60000, httpOnly: true }).json({ data: req.user });
         console.log(req.user);

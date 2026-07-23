@@ -29,9 +29,14 @@ const eventSchema = new Schema({
         type: Boolean,
         default: true
     },
-    organizer:{
+    organizer: {
         type: Types.ObjectId,
-        ref:"user"
+        ref: "user"
+    },
+    category: {
+        type: Types.ObjectId,
+        // hacer modelo de categorias
+        ref: "category"
     }
 });
 const eventModel = model("Event", eventSchema);
