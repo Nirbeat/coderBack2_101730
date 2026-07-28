@@ -16,7 +16,7 @@ export async function getAllService(req) {
     if (req.query.place) {
         filter.place = req.query.place
     }
-    return await eventModel.find(filter);
+    return await eventModel.find(filter).populate("organizer", "id_ first_name last_name");
 }
 
 export async function createEventService(req) {

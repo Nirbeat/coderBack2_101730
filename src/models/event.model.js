@@ -26,8 +26,9 @@ const eventSchema = new Schema({
         min: 0
     },
     status: {
-        type: Boolean,
-        default: true
+      type: String,
+      enum: ['draft', 'published', 'cancelled', 'finished'],
+      default: 'draft'
     },
     organizer: {
         type: Types.ObjectId,
@@ -35,7 +36,6 @@ const eventSchema = new Schema({
     },
     category: {
         type: Types.ObjectId,
-        // hacer modelo de categorias
         ref: "category"
     }
 });

@@ -5,6 +5,7 @@ import cookieParser from "cookie-parser";
 import eventRouter from "./routes/event.routes.js";
 import userRouter from "./routes/user.routes.js";
 import ticketRouter from "./routes/ticket.routes.js";
+import categoryRouter from "./routes/category.routes.js";
 import sessionRouter from "./routes/session.routes.js";
 import { initializePassport } from "./config/passport.js";
 import passport from "passport";
@@ -23,6 +24,7 @@ app.use("/api/events", eventRouter);
 app.use("/api/users", userRouter);
 app.use("/api/tickets", ticketRouter);
 app.use("/api/sessions", sessionRouter);
+app.use("/api/categories", categoryRouter);
 
 
 app.listen(env.PORT, () => {

@@ -15,7 +15,7 @@ export async function isValidPassword(password, hashedPassword) {
 }
 
 export function signToken(data) {
-    return jwt.sign(data, env.JWT_SECRET, { expiresIn: 3 * 60000 });
+    return jwt.sign(data, env.JWT_SECRET, { expiresIn:  3600000 });
 }
 
 export function verifyToken(token) {

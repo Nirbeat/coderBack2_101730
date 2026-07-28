@@ -13,8 +13,9 @@ router.post("/register",
 router.post("/login",
     passport.authenticate("login", { session: false, passReqToCallback: true }),
     async (req, res, next) => {
-        res.cookie("jwt", req.user, { signed: true, maxAge: 60000, httpOnly: true }).json({ data: req.user });
-        console.log(req.user);
+       // res.cookie("jwt", req.user, { signed: true, maxAge: 60000, httpOnly: true }).json({ data: req.user });
+        res.cookie("jwt", req.user, { signed: true, httpOnly: true, maxAge: 3600000 , expires: new Date(Date.now() + 3600000) }).status(200).json({ data: req.user });
+        //console.log(req.user);
     }
 );
 
