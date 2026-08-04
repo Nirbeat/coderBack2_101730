@@ -20,7 +20,6 @@ export async function validToken(req, res, next) {
     }
 }
 
-
 export function autorizedRoles(roles = []) {
     return async function (req, res, next) {
         try {

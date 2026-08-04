@@ -1,4 +1,4 @@
-import { createEventService, deleteEventService, getAllService, getEventByIdService, updateEventService } from "../services/event.service.js";
+import { createEventService, deleteEventService, getAllService, /*getEventByIdService,*/ updateEventService } from "../services/event.service.js";
 
 export async function getAll(req, res) {
     try {

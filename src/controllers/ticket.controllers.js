@@ -1,73 +1,55 @@
-import { response } from "express";
-import { 
+import {
     getAllTicketsService,
     getMyTicketsService,
     getTicketByIdService,
     purchaseTicketService,
     cancelTicketService
-
- } from "../services/ticket.service.js";
-
+} from "../services/ticket.service.js";
 
 export async function getAllTickets(req, res) {
-    try{
-        res.status(200).json({data:"getAllTickets" } )
+    try {
+        res.status(200).json({ data: "getAllTickets" })
     }
-    catch( error ){
-        res.status(500).json({error:error.toString() } )
+    catch (error) {
+        res.status(500).json({ error: error.toString() })
     }
-
 }
 
 export async function getMyTickets(req, res) {
-
-    try{
-        res.status(200).json({data:"getMyTickets" } )
+    try {
+        res.status(200).json({ data: "getMyTickets" })
     }
-    catch( error ){
-        res.status(500).json({error:error.toString() } )
+    catch (error) {
+        res.status(500).json({ error: error.toString() })
     }
-
 }
 
 export async function getTicketById(req, res) {
-
-    try{
-        res.status(200).json({data:"getTicketById" } )
+    try {
+        res.status(200).json({ data: "getTicketById" })
     }
-    catch( error ){
-        res.status(500).json({error:error.toString() } )
+    catch (error) {
+        res.status(500).json({ error: error.toString() })
     }
-
 }
 
-
-
 export async function purchaseTicket(req, res) {
+    try {
+        const ticketCreado = await purchaseTicketService(req);
 
-    try{
-        const ticketCreado = await purchaseTicketService( req );
-
-        res.status(200).json({data:ticketCreado } )
+        res.status(200).json({ data: ticketCreado })
     }
-    catch( error ){
-
-        res.status(500).json({error:error.toString()} );
+    catch (error) {
+        res.status(500).json({ error: error.toString() });
     }
-
-
-    
-
 }
 
 //cambiar el estado a cancelled y actualizar la fecha de cancelación
 export async function cancelTicket(req, res) {
-
-    try{
-        res.status(200).json({data:"cancelTicket" } )
+    try {
+        res.status(200).json({ data: "cancelTicket" })
     }
-    catch( error ){
-        res.status(500).json({error:error.toString() } )
+    catch (error) {
+        res.status(500).json({ error: error.toString() })
     }
-
 }

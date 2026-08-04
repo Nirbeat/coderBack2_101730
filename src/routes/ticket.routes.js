@@ -13,20 +13,9 @@ const router = Router();
 
 // devuelva todos los tickets del usuario - revisar middleware
 router.get("/", autorizedRoles(['admin', 'organizer']), getAllTickets);
-
-
-
-
 router.post("/:eid", validToken, purchaseTicket);
-
-router.get("/my-tickets", validToken, getMyTickets );
-
-// debemos validar q el usuario sea el "dueño" del ticket 
+router.get("/my-tickets", validToken, getMyTickets);
 router.get("/:tid", validToken, getTicketById);
-
 router.patch("/:tid/:eid", validToken, cancelTicket);
-
-
-
 
 export default router;

@@ -28,7 +28,6 @@ export async function validateAdminOrOwner(req, res, next) {
     }
 }
 
-
 export async function validateParam(req, res, next, value) {
     if (!isValidObjectId(value)) {
         next(new Error("el objectId no es válido"));
